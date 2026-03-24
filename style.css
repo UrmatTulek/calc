@@ -1,0 +1,85 @@
+body{
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+#calculator{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    background-color: hsla(0, 0%, 0%, 0.897);
+    border-radius: 15px;
+    max-width: 500px;
+    overflow: hidden;
+}
+#display{
+    width: 100%;
+    padding: 20px;
+    font-size: 5rem;
+    text-align: right;
+    color: white;
+    border: none;
+    background-color: hsla(0, 0%, 0%, 0.897);
+}
+#keys{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+button[onclick*="'+'"],
+button[onclick*="'-'"],
+button[onclick*="'*'"],
+button[onclick*="'/'"],
+button[onclick*="'%'"]{
+    background-color: #ff9500;
+}
+button[onclick*="'+'"]:hover,
+button[onclick*="'-'"]:hover,
+button[onclick*="'*'"]:hover,
+button[onclick*="'/'"]:hover,
+button[onclick*="'%'"]:hover{
+    background-color: hsl(39, 100%, 70%);
+}
+button{
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+    border: none;
+    font-size: 3rem;
+    color:white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.25s;
+    background-color: hsla(0, 0%, 0%, 0.897);
+}
+button:hover{
+    background-color: hsl(0, 0%, 20%);
+}
+.topBtn{
+    color:black;
+    background-color: hsl(39, 100%, 50%);
+}
+.topBtn:hover{
+    background-color: hsl(39, 100%, 70%);
+}
+#equalsBtn{
+    background-color: hsl(35, 100%, 50%);
+    grid-column: 4;
+}
+#equalsBtn:hover{
+    background-color: hsl(39, 100%, 70%);
+}
+#backspaceBtn{
+    grid-column: 3;
+}
+#historyContainer{
+    color: white;
+    font-size: 1.5rem;
+    border-bottom: 1px solid black;
+    height: 80px;
+    overflow-y: auto;
+    text-align: right;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+}
